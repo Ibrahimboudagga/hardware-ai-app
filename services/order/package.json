@@ -1,0 +1,23 @@
+{
+  "name": "@hardware-store/order-service",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "test": "jest --config jest.config.js",
+    "test:watch": "jest --config jest.config.js --watch",
+    "test:coverage": "jest --config jest.config.js --coverage",
+    "clean": "rm -rf dist coverage"
+  },
+  "dependencies": {
+    "@hardware-store/shared-types": "*",
+    "@hardware-store/shared-utils": "*"
+  },
+  "devDependencies": {
+    "@hardware-store/test-utils": "*",
+    "typescript": "^5.4.0"
+  }
+}

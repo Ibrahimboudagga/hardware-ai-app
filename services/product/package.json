@@ -1,0 +1,32 @@
+{
+  "name": "@hardware-store/product-service",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "test": "jest --config jest.config.js",
+    "test:watch": "jest --config jest.config.js --watch",
+    "test:coverage": "jest --config jest.config.js --coverage",
+    "clean": "rm -rf dist coverage"
+  },
+  "dependencies": {
+    "@hardware-store/shared-types": "*",
+    "@hardware-store/shared-utils": "*",
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.0",
+    "express": "^5.2.1",
+    "multer": "^2.0.0",
+    "pg": "^8.13.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@hardware-store/test-utils": "*",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^1.4.12",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.4.0"
+  }
+}

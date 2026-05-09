@@ -1,0 +1,23 @@
+{
+  "name": "@hardware-store/test-utils",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "pg": "^8.11.0",
+    "ioredis": "^5.3.0",
+    "testcontainers": "*",
+    "@testcontainers/postgresql": "*",
+    "@testcontainers/redis": "*",
+    "supertest": "*"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.10.0",
+    "@types/supertest": "*",
+    "typescript": "^5.4.0"
+  }
+}

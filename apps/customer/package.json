@@ -1,0 +1,15 @@
+{
+  "name": "@hardware-store/customer-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "build": "echo 'Expo build handled via EAS'",
+    "clean": "rm -rf node_modules .expo"
+  },
+  "dependencies": {
+    "@hardware-store/shared-types": "*",
+    "@hardware-store/shared-utils": "*",
+    "@hardware-store/api-contracts": "*"
+  }
+}

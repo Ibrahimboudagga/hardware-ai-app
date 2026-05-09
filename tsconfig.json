@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@hardware-store/shared-types": ["packages/shared-types/src"],
+      "@hardware-store/shared-utils": ["packages/shared-utils/src"],
+      "@hardware-store/api-contracts": ["packages/api-contracts/src"]
+    }
+  },
+  "references": [
+    { "path": "packages/shared-types" },
+    { "path": "packages/shared-utils" },
+    { "path": "packages/api-contracts" }
+  ],
+  "include": [],
+  "exclude": ["node_modules", "dist"]
+}

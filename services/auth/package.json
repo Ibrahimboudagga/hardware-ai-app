@@ -1,0 +1,33 @@
+{
+  "name": "@hardware-store/auth-service",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn src/index.ts",
+    "test": "jest --config jest.config.js",
+    "test:watch": "jest --config jest.config.js --watch",
+    "test:coverage": "jest --config jest.config.js --coverage",
+    "clean": "rm -rf dist coverage"
+  },
+  "dependencies": {
+    "@hardware-store/shared-types": "*",
+    "@hardware-store/shared-utils": "*",
+    "bcrypt": "^5.1.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.13.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@hardware-store/test-utils": "*",
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/pg": "^8.11.0",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.4.0"
+  }
+}
